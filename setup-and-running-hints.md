@@ -64,7 +64,8 @@ location ~* ^/admin/.* {
 } 
 ```
 
-for static files
+For static files
+
 ```    
 location /static/ {
     autoindex on;
@@ -72,7 +73,13 @@ location /static/ {
 }
 ```
 
+In settings.py specify 
+``` STATIC_ROOT = os.path.join(BASE_DIR, "static/") ```
+and collect all static file in to them:
+``` Collect all static file in /mapa/markers/static/ ```
+
 ##usefull setup links
   https://simpleit.rocks/python/django/set-up-ubuntu-to-serve-a-django-website-step-by-step/
+[Django static set up](http://zetblog.ru/django-nastraivaem-static_root-staticfiles_dirs-i-media_root-pravilno.html)
    
 
